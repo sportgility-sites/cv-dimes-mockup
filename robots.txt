@@ -1,2 +1,4 @@
 User-agent: *
 Disallow: /
+
+# CV Dimes mock-up preview
