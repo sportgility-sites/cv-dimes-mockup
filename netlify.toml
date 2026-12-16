@@ -1,3 +1,4 @@
-# main branch: never build (keeps production deploys at zero). The site lives on the "preview" branch.
+# preview branch: build this one (free branch deploy)
 [build]
-ignore = "exit 0"
+publish = "."
+ignore = "exit 1"
