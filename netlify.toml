@@ -1,0 +1,3 @@
+# main branch: never build (keeps production deploys at zero). The site lives on the "preview" branch.
+[build]
+ignore = "exit 0"
